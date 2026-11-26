@@ -1,2 +1,14 @@
-# formula-rear-wing-study
-A Python study that uses published airfoil data to estimate how rear-wing angle affects downforce and drag on a Formula SAE car, and identify the best angle within a chosen drag limit at 20 m/s.
+# Formula SAE Rear-Wing Study
+
+Which rear-wing angle gives the most downforce at 20 m/s
+within a chosen drag budget?
+
+## First milestone
+
+Calculate and plot downforce and drag versus speed using
+example coefficients. Check the results against a hand calculation.
+
+## Next milestone
+
+Use published airfoil data to compare angles and explain
+the limits of the recommendation.
